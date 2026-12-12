@@ -1,0 +1,96 @@
+{
+  "$schema": "https://schema.freqtrade.io/schema.json",
+  "bot_name": "freqtrade-render-dryrun",
+  "initial_state": "running",
+  "dry_run": true,
+  "dry_run_wallet": 1000,
+  "fee": 0.0005,
+  "trading_mode": "futures",
+  "margin_mode": "isolated",
+  "max_open_trades": 3,
+  "stake_currency": "USDT",
+  "stake_amount": "unlimited",
+  "tradable_balance_ratio": 0.99,
+  "timeframe": "5m",
+  "strategy": "PhoenixPrecisionV7_B",
+  "exchange": {
+    "name": "bybit",
+    "key": "",
+    "secret": "",
+    "ccxt_config": {
+      "enableRateLimit": true
+    },
+    "ccxt_async_config": {
+      "enableRateLimit": true
+    },
+    "pair_whitelist": [
+      "SOL/USDT:USDT",
+      "DOGE/USDT:USDT",
+      "NEAR/USDT:USDT",
+      "SUI/USDT:USDT",
+      "AVAX/USDT:USDT",
+      "ADA/USDT:USDT",
+      "ETH/USDT:USDT",
+      "UNI/USDT:USDT",
+      "BNB/USDT:USDT",
+      "APT/USDT:USDT",
+      "OP/USDT:USDT",
+      "XRP/USDT:USDT",
+      "FIL/USDT:USDT",
+      "ETC/USDT:USDT",
+      "INJ/USDT:USDT"
+    ],
+    "pair_blacklist": [],
+    "enable_ws": {
+      "ohlcv": true,
+      "orderbook": true
+    }
+  },
+  "pairlists": [
+    {
+      "method": "StaticPairList"
+    }
+  ],
+  "entry_pricing": {
+    "price_side": "same",
+    "use_order_book": true,
+    "order_book_top": 1,
+    "price_last_balance": 0.0,
+    "check_depth_of_market": {
+      "enabled": false,
+      "bids_to_ask_delta": 1
+    }
+  },
+  "exit_pricing": {
+    "price_side": "same",
+    "use_order_book": true,
+    "order_book_top": 1
+  },
+  "order_types": {
+    "entry": "limit",
+    "exit": "limit",
+    "stoploss": "market",
+    "stoploss_on_exchange": false
+  },
+  "order_time_in_force": {
+    "entry": "GTC",
+    "exit": "GTC"
+  },
+  "api_server": {
+    "enabled": true,
+    "listen_ip_address": "0.0.0.0",
+    "listen_port": 10000,
+    "verbosity": "error",
+    "enable_openapi": false,
+    "jwt_secret_key": "SET_IN_RENDER_ENVIRONMENT",
+    "ws_token": "SET_IN_RENDER_ENVIRONMENT",
+    "CORS_origins": [],
+    "username": "SET_IN_RENDER_ENVIRONMENT",
+    "password": "SET_IN_RENDER_ENVIRONMENT"
+  },
+  "telegram": {
+    "enabled": false,
+    "token": "not-configured",
+    "chat_id": "0"
+  }
+}

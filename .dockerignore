@@ -1,0 +1,11 @@
+.git
+.venv
+__pycache__
+*.pyc
+*.sqlite
+*.db
+.env
+logs
+backtest_results
+hyperopt_results
+data

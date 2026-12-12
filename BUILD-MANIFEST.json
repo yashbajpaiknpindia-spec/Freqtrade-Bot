@@ -1,0 +1,22 @@
+{
+  "strategy": "PhoenixPrecisionV7_B",
+  "strategy_sha256": "1004ea8ea6d7b038ca66810c3e8573b4e1f9711184a988b157fc4f571a82db21",
+  "exchange": "bybit",
+  "market": "USDT linear perpetual futures",
+  "default_profile": "active_15",
+  "profiles": {
+    "active_15": 15,
+    "backtest_3": 3,
+    "backtest_10": 10,
+    "backtest_8": 8
+  },
+  "dry_run_forced": true,
+  "database_path": "sqlite:////var/data/tradesv3.dryrun.sqlite",
+  "memory_page": "/memory",
+  "memory_sample_seconds": 5,
+  "peak_memory_persisted": true,
+  "ccxt_rate_limit_enabled": true,
+  "bybit_ohlcv_websocket": true,
+  "bybit_orderbook_websocket": true,
+  "binance_configured": false
+}

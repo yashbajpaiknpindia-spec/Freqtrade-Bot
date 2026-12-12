@@ -1,0 +1,10 @@
+.env
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+__pycache__/
+*.py[cod]
+logs/
+user_data/data/
+user_data/backtest_results/

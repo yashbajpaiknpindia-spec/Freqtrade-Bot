@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: freqtrade-bot
+    runtime: docker
+    plan: starter
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeploy: true
+    healthCheckPath: /api/v1/ping
+    disk:
+      name: freqtrade-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PAIR_PROFILE
+        value: active_15
+      - key: FREQTRADE__DRY_RUN
+        value: "true"
+      - key: FREQTRADE__DB_URL
+        value: sqlite:////var/data/tradesv3.dryrun.sqlite
+      - key: FREQTRADE_API_USERNAME
+        sync: false
+      - key: FREQTRADE_API_PASSWORD
+        sync: false
+      - key: FREQTRADE_JWT_SECRET
+        sync: false
+      - key: FREQTRADE_WS_TOKEN
+        sync: false
